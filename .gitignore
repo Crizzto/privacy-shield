@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.exe
+.env
+.env.*
+Thumbs.db
+desktop.ini
